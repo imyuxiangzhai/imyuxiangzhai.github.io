@@ -3,7 +3,7 @@ const profile = {
   "name": "Yuxiang Zhai",
   "email": "diyx22@mails.tsinghua.edu.cn",
   "role": "PhD Candidate in Design · Tsinghua University",
-  "bio": "I study how people question the technologies shaping their lives and imagine alternatives. In my doctoral research, I work with older adults to explore what they want those technologies to do and what they would rather leave to people.",
+  "bio": "I’m a researcher and designer. I’m currently focusing on Participatory Design, which empowers older adults through co-speculation. In my previous works, I have explored how the strengths and experiences of older adults are highlighted and stimulated in collaborations with designers.As participants in the design process, older adults act as the “experts” of their communities. Through Critique and Envision emphasized in Speculative Design, a platform for imaginative discourse could be created to conceptualize possibilities for the future digital aging society through the lens of these older individuals’ experiences.",
   "news": [
     [
       "2026.04",
@@ -13,9 +13,14 @@ const profile = {
       "2026.02",
       "I completed a year as a visiting PhD student at the University of Edinburgh."
     ],
+ [
+      "2025.02",
+      "I began my year-long research visit at the Institute for Design Informatics, School of Informatics, University of Edinburgh, under the mentorship of John Vines. "
+    ],
+    
     [
       "2025.04",
-      "Two CHI papers examine how older adults respond to deepfake scams and how wearables might support emotional well-being during menopause."
+      "Two CHI papers examine how older adults understand deepfake scams and how wearables might support emotional well-being during menopause."
     ]
   ],
   "research": [
@@ -113,7 +118,7 @@ const profile = {
     },
     {
       "id": "agents",
-      "venue": "Chinese CHI 2024 · Published 2025",
+      "venue": "Chinese CHI 2024",
       "title": "Enhancing Older Adults’ Lives with Conversational Agents: A Systematic Review of Contexts, Capabilities, and User-Centered Design Strategies",
       "authors": "J. Du, T. Jin, R. Niu, Y. Zhai & X. Fu",
       "url": "https://dl.acm.org/doi/10.1145/3758871.3758891"
@@ -176,29 +181,10 @@ const profile = {
         ]
       ]
     },
-    {
-      "date": "2023–2024",
-      "title": "Jia Shu",
-      "role": "Participatory design · Chengdu",
-      "description": "Across six communities in Chengdu, our team mapped the memories of 261 households. I designed a toolkit and a guide for three groups of participants. The project was selected for the 14th National Exhibition of Fine Arts.",
-      "images": [
-        [
-          "project2-1.svg",
-          "Chengdu, Jinniu District"
-        ],
-        [
-          "project2-2.svg",
-          "Household memories"
-        ],
-        [
-          "project2-3.svg",
-          "Toolkit and guide"
-        ]
-      ]
-    }
+
   ],
   "zh": {
-    "role": "清华大学美术学院 · 设计学博士候选人",
+    "role": "清华大学美术学院 ·清华大学未来实验室· 设计学博士生",
     "bio": "我关注人们如何质疑正在改变日常生活的技术，并共同构想其他可能。在博士研究中，我与老年人一起探讨，哪些事他们希望交给技术，哪些事他们更愿意由人来做。",
     "news": [
       "我们在 CHI 发表的两篇论文分别讨论了老年人如何参与思辨设计，以及人机交互研究如何理解照护。",
@@ -261,26 +247,7 @@ const profile = {
             "工具包与操作手册"
           ]
         ]
-      },
-      {
-        "date": "2023–2024",
-        "title": "家书",
-        "role": "参与式设计 · 成都",
-        "description": "我们在成都市金牛区的六个社区走访了 261 户家庭，绘制家庭记忆地图。我为三方参与者设计了参与式行动工具包和配套操作手册。项目入选第十四届全国美术作品展览。",
-        "images": [
-          [
-            "project2-1-zh.svg",
-            "成都市金牛区"
-          ],
-          [
-            "project2-2-zh.svg",
-            "家庭记忆"
-          ],
-          [
-            "project2-3-zh.svg",
-            "工具包与操作手册"
-          ]
-        ]
+      }
       }
     ]
   }
