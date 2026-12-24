@@ -3,8 +3,12 @@ const profile = {
   "name": "Yuxiang Zhai",
   "email": "diyx22@mails.tsinghua.edu.cn",
   "role": "PhD Candidate in Design · Tsinghua University",
-  "bio": "I’m a researcher and designer working at the intersection of participatory design, speculative design, and human–computer interaction (HCI). My doctoral research explores how older adults draw on their lived experiences to question emerging technologies and imagine alternatives. I work with older adults as experts in their own lives and communities, developing methods that bring them together with designers to critically examine how digital technologies might shape later life and envision the futures they want.",
+  "bio": "My research explores how critical and speculative design can challenge dominant assumptions, reveal power relations, and envision alternative futures. Drawing on participatory design and research through design, I investigate how individuals and communities can critically engage with emerging technologies.",
   "news": [
+   [
+  "2026.12",
+  "Our paper reflecting on our experiences as student researchers in aging research through collaborative autoethnography has been accepted to CHI 2027!"
+],
     [
       "2026.04",
       "Our CHI papers explore how older adults participate in speculative design and how HCI researchers understand care."
@@ -183,8 +187,9 @@ const profile = {
   ],
   "zh": {
     "role": "清华大学 · 设计学博士候选人",
-    "bio": "我是一名研究者和设计师，研究方向涵盖参与式设计、思辨设计与人机交互（HCI）。我的博士研究关注老年人如何从自身的生活经验出发，审视新兴技术并构想其他可能。老年人是理解自身生活与所在社区的专家。我与他们合作，探索如何让老年人与设计师一起反思数字技术可能怎样改变晚年生活，并共同描绘他们期待的未来。",
+    "bio": "通过思辨设计与参与式设计结合的设计方法，探索个人与社群如何审视新兴技术对自身生活的影响，并参与塑造技术的发展方向",
     "news": [
+       "我们的论文已被 CHI2027 录用！这边工作中，我们运用协作式自我民族志，共同反思作为学生研究者开展老龄化研究的经历",
       "我们在 CHI 2026 发表的两篇论文分别探讨了老年人如何参与思辨设计，以及人机交互研究者如何理解照护。",
       "我结束了在爱丁堡大学为期一年的博士访学。",
       "我们在 CHI 2025 发表的两项研究分别探讨了老年人如何理解深度伪造诈骗，以及可穿戴设备如何支持更年期的情绪健康。",
