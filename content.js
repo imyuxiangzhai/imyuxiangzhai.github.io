@@ -168,7 +168,7 @@ const profile = {
       "date": "2023–2024",
       "title": "Jia Shu",
       "role": "Participatory design · Chengdu",
-      "description": "Across six communities in Chengdu, our team mapped the memories of 261 households. I designed a toolkit and a guide for three groups of participants. The project was selected for the 14th National Exhibition of Fine Arts.",
+      "description": "Across six communities in Chengdu, our team mapped the memories of 261 households. I designed a toolkit and a guide for three groups of participants. ",
       "images": [
         [
           "jiashu-1-zh.jpg",
@@ -183,26 +183,24 @@ const profile = {
           "Walk in and collect"
         ]
       ]
-    }
-  ],
-  [
+      },
     {
-      "date": "2023–2024",
-      "title": "Jia Shu",
-      "role": "Participatory design · Chengdu",
-      "description": "Across six communities in Chengdu, our team mapped the memories of 261 households. I designed a toolkit and a guide for three groups of participants. The project was selected for the 14th National Exhibition of Fine Arts.",
+      "date": "2023",
+      "title": "Little Listener",
+      "role": "Intergenerational dialogue · Beijing",
+      "description": "Through a three-week workshop with 12 seventh-grade students, we explored how grandchildren engage their grandparents in life review through everyday conversations, storytelling, and the collection of personal mementos",
       "images": [
         [
-          "jiashu-1-zh.jpg",
-          "Toolkit and guide"
+          "LL-1-zh.jpg",
+          "One little listener is sharing the stories"
         ],
         [
-          "jiashu-2-zh.jpg",
-          "Final look"
+          "LL-2-zh.jpg",
+          "All the mementos"
         ],
         [
-          "jiashu-3-zh.jpg",
-          "Walk in and collect"
+          "LL-3-zh.jpg",
+          "Debriefing"
         ]
       ]
     }
@@ -227,8 +225,8 @@ const profile = {
         "合成的声音可能听起来像亲人的声音，生成的图像也可能让人想起童年的家。从遭遇诈骗到回忆往事，我研究老年人如何理解这些与生成式人工智能相遇的经历。"
       ],
       [
-        "性别、老龄化与照护",
-        "谁的经验决定了怎样才算照护？我与合作者一起探讨人们如何度过更年期，以及他们希望可穿戴设备能察觉哪些变化。"
+        "性别、老龄化与关怀",
+        "谁的经验决定了怎样才算关怀？我与合作者一起探讨人们如何度过更年期，以及他们希望可穿戴设备能察觉哪些变化。"
       ]
     ],
     "education": [
@@ -258,30 +256,27 @@ const profile = {
         "date": "2023–2024",
         "title": "家书",
         "role": "参与式设计 · 成都",
-        "description": "我们在成都市金牛区的六个社区走访了 261 户家庭，绘制家庭记忆地图。我为三方参与者设计了参与式行动工具包和配套操作手册。项目入选第十四届全国美术作品展览。",
+        "description": "通过与12名初一学生开展为期三周的工作坊，我们探索了孙辈如何通过日常对话、故事讲述与纪念物收集，引导祖辈回顾人生经历",
         "images": [
           [
-            "jiashu-1-zh.jpg",
-            "工具包与操作手册"
+            "LL-1-zh.jpg",
+            "一位小小聆听者在分享"
           ],
           [
-            "jiashu-2-zh.jpg",
-            "家书最终成品"
+            "LL-2-zh.jpg",
+            "所有纪念物"
           ],
           [
-            "jiashu-3-zh.jpg",
-            "入户收集"
+            "LL-3-zh.jpg",
+            "第一次破冰"
           ]
         ]
-      }
-      
-    ]
-     [
+          },
       {
-        "date": "2023–2024",
-        "title": "家书",
-        "role": "参与式设计 · 成都",
-        "description": "我们在成都市金牛区的六个社区走访了 261 户家庭，绘制家庭记忆地图。我为三方参与者设计了参与式行动工具包和配套操作手册。项目入选第十四届全国美术作品展览。",
+        "date": "2023",
+        "title": "小小聆听者",
+        "role": "代际对话 · 北京",
+        "description": "我们在成都市金牛区的六个社区走访了 261 户家庭，绘制家庭记忆地图。我为三方参与者设计了参与式行动工具包和配套操作手册。",
         "images": [
           [
             "jiashu-1-zh.jpg",
