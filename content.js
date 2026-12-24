@@ -172,15 +172,37 @@ const profile = {
       "images": [
         [
           "jiashu-1-zh.jpg",
-          "Chengdu, Jinniu District"
+          "Toolkit and guide"
         ],
         [
-          "jiashu-1-zh.jpg",
-          "Household memories"
+          "jiashu-2-zh.jpg",
+          "Final look"
         ],
+        [
+          "jiashu-3-zh.jpg",
+          "Walk in and collect"
+        ]
+      ]
+    }
+  ],
+  [
+    {
+      "date": "2023–2024",
+      "title": "Jia Shu",
+      "role": "Participatory design · Chengdu",
+      "description": "Across six communities in Chengdu, our team mapped the memories of 261 households. I designed a toolkit and a guide for three groups of participants. The project was selected for the 14th National Exhibition of Fine Arts.",
+      "images": [
         [
           "jiashu-1-zh.jpg",
           "Toolkit and guide"
+        ],
+        [
+          "jiashu-2-zh.jpg",
+          "Final look"
+        ],
+        [
+          "jiashu-3-zh.jpg",
+          "Walk in and collect"
         ]
       ]
     }
@@ -240,18 +262,42 @@ const profile = {
         "images": [
           [
             "jiashu-1-zh.jpg",
-            "成都市金牛区"
-          ],
-          [
-            "jiashu-2-zh.svg",
-            "家庭记忆"
-          ],
-          [
-            "jiashu-3-zh.svg",
             "工具包与操作手册"
+          ],
+          [
+            "jiashu-2-zh.jpg",
+            "家书最终成品"
+          ],
+          [
+            "jiashu-3-zh.jpg",
+            "入户收集"
           ]
         ]
       }
+      
+    ]
+     [
+      {
+        "date": "2023–2024",
+        "title": "家书",
+        "role": "参与式设计 · 成都",
+        "description": "我们在成都市金牛区的六个社区走访了 261 户家庭，绘制家庭记忆地图。我为三方参与者设计了参与式行动工具包和配套操作手册。项目入选第十四届全国美术作品展览。",
+        "images": [
+          [
+            "jiashu-1-zh.jpg",
+            "工具包与操作手册"
+          ],
+          [
+            "jiashu-2-zh.jpg",
+            "家书最终成品"
+          ],
+          [
+            "jiashu-3-zh.jpg",
+            "入户收集"
+          ]
+        ]
+      }
+      
     ]
   }
 };
