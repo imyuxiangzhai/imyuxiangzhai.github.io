@@ -202,11 +202,11 @@ if(zh){
  box.querySelector('button').textContent='关闭 ×'
  box.querySelectorAll('div button').forEach((b,i)=>b.setAttribute('aria-label',i?'下一张':'上一张'))
 }
-const labels=zh?{news:'动态',research:'研究方向',practice:'设计实践',publications:'发表论文',cv:'履历（中文版；switch to EN for EN version）'}:{news:'News',research:'Research',practice:'Design Practice',publications:'Publications',cv:'CV(English Version;中文版请先切换语言)'}
+const labels=zh?{news:'动态',research:'研究方向',practice:'设计实践',publications:'发表论文',cv:'履历'}:{news:'News',research:'Research',practice:'Design Practice',publications:'Publications',cv:'CV'}
 $('nav').innerHTML=Object.entries(labels).map(([id,t])=>'<a href="#'+id+'">'+t+'</a>').join('')
 $('nav').innerHTML+='<a id="lang" lang="'+tr('zh-CN','en-US')+'" href="?lang='+tr('zh','en')+'">'+tr('中文','English')+'</a>'
 $('#lang').onclick=()=>{$('#lang').href='?lang='+tr('zh','en')+location.hash}
-const sec=(k,rows)=>'<section id="'+k+'"><div><h2>'+labels[k]+'</h2>'+(k==='cv'?'<button onclick="window.print()">'+tr('Print / Save CV as PDF','打印或另存为 PDF')+' ↗</button>':'')+'</div><div>'+rows.join('')+'</div></section>'
+const sec=(k,rows)=>'<section id="'+k+'"><div><h2>'+labels[k]+'</h2>'+(k==='cv'?'<button onclick="window.print()">'+tr('Print / Save CV','打印或另存为 PDF')+' ↗</button>':'')+'</div><div>'+rows.join('')+'</div></section>'
 const row=(a,b,id='')=>'<article'+(id?' id="'+id+'"':'')+'><time>'+a+'</time><div>'+b+'</div></article>'
 const title=(a,b)=>'<h3>'+a+'</h3><aside>'+b+'</aside>'
 const mail='<a href="mailto:'+d.email+'">'+d.email+'</a>'
