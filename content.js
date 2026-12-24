@@ -3,7 +3,7 @@ const profile = {
   "name": "Yuxiang Zhai",
   "email": "diyx22@mails.tsinghua.edu.cn",
   "role": "PhD Candidate in Design · Tsinghua University",
-  "bio": "I’m a researcher and designer. I’m currently focusing on Participatory Design, which empowers older adults through co-speculation. In my previous works, I have explored how the strengths and experiences of older adults are highlighted and stimulated in collaborations with designers.As participants in the design process, older adults act as the “experts” of their communities. Through Critique and Envision emphasized in Speculative Design, a platform for imaginative discourse could be created to conceptualize possibilities for the future digital aging society through the lens of these older individuals’ experiences.",
+  "bio": "I’m a researcher and designer working at the intersection of participatory design, speculative design, and human–computer interaction (HCI). My doctoral research explores how older adults draw on their lived experiences to question emerging technologies and imagine alternatives. I work with older adults as experts in their own lives and communities, developing methods that bring them together with designers to critically examine how digital technologies might shape later life and envision the futures they want.",
   "news": [
     [
       "2026.04",
@@ -13,14 +13,13 @@ const profile = {
       "2026.02",
       "I completed a year as a visiting PhD student at the University of Edinburgh."
     ],
- [
-      "2025.02",
-      "I began my year-long research visit at the Institute for Design Informatics, School of Informatics, University of Edinburgh, under the mentorship of John Vines. "
-    ],
-    
     [
       "2025.04",
-      "Two CHI papers examine how older adults understand deepfake scams and how wearables might support emotional well-being during menopause."
+      "Our two publications at CHI 2025 explore how older adults understand deepfake scams and how wearables might support emotional well-being during menopause."
+    ],
+    [
+      "2025.02",
+      "I began a year-long research visit at the Institute for Design Informatics in the School of Informatics at the University of Edinburgh, under the mentorship of John Vines."
     ]
   ],
   "research": [
@@ -118,7 +117,7 @@ const profile = {
     },
     {
       "id": "agents",
-      "venue": "Chinese CHI 2024",
+      "venue": "Chinese CHI 2024 · Published 2025",
       "title": "Enhancing Older Adults’ Lives with Conversational Agents: A Systematic Review of Contexts, Capabilities, and User-Centered Design Strategies",
       "authors": "J. Du, T. Jin, R. Niu, Y. Zhai & X. Fu",
       "url": "https://dl.acm.org/doi/10.1145/3758871.3758891"
@@ -145,17 +144,17 @@ const profile = {
       "PhD Candidate, Design Studies"
     ],
     [
-      "2025 – 2026",
+      "2025–2026",
       "University of Edinburgh",
       "Visiting PhD Student"
     ],
     [
-      "2020 – 2022",
+      "2020–2022",
       "Parsons School of Design",
       "Master’s degree, Design and Technology"
     ],
     [
-      "2015 – 2019",
+      "2015–2019",
       "Savannah College of Art and Design",
       "Bachelor’s degree, Industrial Design"
     ]
@@ -180,49 +179,49 @@ const profile = {
           "Toolkit and guide"
         ]
       ]
-    },
-
+    }
   ],
   "zh": {
-    "role": "清华大学美术学院 ·清华大学未来实验室· 设计学博士生",
-    "bio": "我关注人们如何质疑正在改变日常生活的技术，并共同构想其他可能。在博士研究中，我与老年人一起探讨，哪些事他们希望交给技术，哪些事他们更愿意由人来做。",
+    "role": "清华大学 · 设计学博士候选人",
+    "bio": "我是一名研究者和设计师，研究方向涵盖参与式设计、思辨设计与人机交互（HCI）。我的博士研究关注老年人如何从自身的生活经验出发，审视新兴技术并构想其他可能。老年人是理解自身生活与所在社区的专家。我与他们合作，探索如何让老年人与设计师一起反思数字技术可能怎样改变晚年生活，并共同描绘他们期待的未来。",
     "news": [
-      "我们在 CHI 发表的两篇论文分别讨论了老年人如何参与思辨设计，以及人机交互研究如何理解照护。",
+      "我们在 CHI 2026 发表的两篇论文分别探讨了老年人如何参与思辨设计，以及人机交互研究者如何理解照护。",
       "我结束了在爱丁堡大学为期一年的博士访学。",
-      "我们在 CHI 发表的两项研究分别探讨老年人如何应对深度伪造诈骗，以及可穿戴设备如何支持更年期的情绪健康。"
+      "我们在 CHI 2025 发表的两项研究分别探讨了老年人如何理解深度伪造诈骗，以及可穿戴设备如何支持更年期的情绪健康。",
+      "我开始在爱丁堡大学信息学院设计信息学研究所进行为期一年的博士访学，由 John Vines 指导。"
     ],
     "research": [
       [
         "参与式思辨设计",
-        "老年人如何借助生活经验讨论尚未出现的技术？我探索如何设计工作坊，让参与者既能质疑技术背后的假设，也能提出自己的设想。"
+        "老年人如何将生活经验带入对尚未出现的技术的讨论？我开发工作坊方法，让参与者既能质疑已有构想，也能提出自己的创意。"
       ],
       [
         "信任与生成式人工智能",
-        "合成的声音可能听起来像亲人，生成的图像也可能唤起童年记忆。我研究老年人如何理解这些体验，以及他们如何判断何时可以相信技术。"
+        "合成的声音可能听起来像亲人的声音，生成的图像也可能让人想起童年的家。从遭遇诈骗到回忆往事，我研究老年人如何理解这些与生成式人工智能相遇的经历。"
       ],
       [
         "性别、老龄化与照护",
-        "谁的经验决定了什么算得上照护？我与合作者一起探讨人们如何经历更年期，以及她们希望可穿戴设备关注哪些变化。"
+        "谁的经验决定了怎样才算照护？我与合作者一起探讨人们如何度过更年期，以及他们希望可穿戴设备能察觉哪些变化。"
       ]
     ],
     "education": [
       [
-        "2022 至今",
+        "2022–至今",
         "清华大学",
         "设计学博士在读"
       ],
       [
-        "2025 – 2026",
+        "2025–2026",
         "爱丁堡大学",
         "博士访学"
       ],
       [
-        "2020 – 2022",
+        "2020–2022",
         "帕森斯设计学院",
         "设计与技术硕士"
       ],
       [
-        "2015 – 2019",
+        "2015–2019",
         "萨凡纳艺术与设计学院",
         "工业设计学士"
       ]
@@ -248,7 +247,6 @@ const profile = {
           ]
         ]
       }
-      }
     ]
   }
-}
+};
