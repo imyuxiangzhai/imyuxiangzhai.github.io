@@ -171,15 +171,15 @@ const profile = {
       "description": "Across six communities in Chengdu, our team mapped the memories of 261 households. I designed a toolkit and a guide for three groups of participants. The project was selected for the 14th National Exhibition of Fine Arts.",
       "images": [
         [
-          "jiashu-1.svg",
+          "jiashu-1-zh.jpg",
           "Chengdu, Jinniu District"
         ],
         [
-          "jiashu-2.svg",
+          "jiashu-1-zh.jpg",
           "Household memories"
         ],
         [
-          "jiashu-3.svg",
+          "jiashu-1-zh.jpg",
           "Toolkit and guide"
         ]
       ]
