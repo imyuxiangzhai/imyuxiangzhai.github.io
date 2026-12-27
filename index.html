@@ -132,6 +132,11 @@ html[lang=zh-CN] :is(p,article,.related){line-height:1.7}
  .hero .portrait{max-width:min(278px,88%)}
 }
 @media screen and (max-width:900px){.hero h1{font-size:min(11vw,78px)}}
+#cv>div:first-child{flex-wrap:wrap}
+.cv-files{margin:0 0 18px;font-size:15px;line-height:1.5}
+.cv-files a{color:var(--b);text-decoration:underline;text-underline-offset:3px}
+.cv-files aside{margin-top:5px;font-size:14px}
+@media print{.cv-files{display:none}}
 </style>
 <header><a class="logo" href="#"><svg viewBox="-20 -20 40 40" id="mark"></svg>Yuxiang Zhai</a><nav></nav></header><main></main><dialog aria-label="Jia Shu gallery"><button onclick="this.parentElement.close()">Close ×</button><img alt=""><div><button aria-label="Previous" onclick="showSlide(slide-1)">←</button><span aria-live="polite"></span><button aria-label="Next" onclick="showSlide(slide+1)">→</button></div></dialog><footer></footer>
 <script src="content.js"></script><script>
@@ -206,7 +211,10 @@ const labels=zh?{news:'动态',research:'研究方向',practice:'设计实践',p
 $('nav').innerHTML=Object.entries(labels).map(([id,t])=>'<a href="#'+id+'">'+t+'</a>').join('')
 $('nav').innerHTML+='<a id="lang" lang="'+tr('zh-CN','en-US')+'" href="?lang='+tr('zh','en')+'">'+tr('中文','English')+'</a>'
 $('#lang').onclick=()=>{$('#lang').href='?lang='+tr('zh','en')+location.hash}
-const sec=(k,rows)=>'<section id="'+k+'"><div><h2>'+labels[k]+'</h2>'+(k==='cv'?'<button onclick="window.print()">'+tr('Print / Save CV','打印或另存为 PDF')+' ↗</button>':'')+'</div><div>'+rows.join('')+'</div></section>'
+const cvPdf=tr('Yuxiang_Zhai_CV_EN.pdf','Yuxiang_Zhai_CV_CN.pdf')
+const cvLink='<a href="'+cvPdf+'" download>'+tr('Download English CV (PDF)','下载中文版简历（PDF）')+' ↓</a>'
+const cvFiles='<div class="cv-files">'+cvLink+'<aside>'+tr('For the Chinese CV, <a href="?lang=zh#cv">switch to Chinese</a>.','如需英文版简历，请<a href="?lang=en#cv">切换至英文页面</a>。')+'</aside></div>'
+const sec=(k,rows)=>'<section id="'+k+'"><div><h2>'+labels[k]+'</h2>'+(k==='cv'?cvFiles:'')+'</div><div>'+rows.join('')+'</div></section>'
 const row=(a,b,id='')=>'<article'+(id?' id="'+id+'"':'')+'><time>'+a+'</time><div>'+b+'</div></article>'
 const title=(a,b)=>'<h3>'+a+'</h3><aside>'+b+'</aside>'
 const mail='<a href="mailto:'+d.email+'">'+d.email+'</a>'
@@ -214,7 +222,7 @@ function related([id,en,cn]){
 const p=d.papers.find(p=>p.id===id)
 return '<a class="related" target="_blank" rel="noopener" href="'+p.url+'"><small>'+p.venue+'</small><span>'+tr(en,cn)+' ↗</span></a>'
 }
-$('main').innerHTML='<div class="hero"><div><small>'+tr('DESIGN RESEARCHER','设计研究者')+'</small><h1>'+d.name+'</h1>'+d.role+'<p>'+d.bio+'</p><div class="links"><a href="mailto:'+d.email+'">'+tr('Email me','邮件联系')+' ↗</a><a href="#publications">'+tr('All publications','全部论文')+' ↓</a><a href="'+tr('Yuxiang_Zhai_CV_EN.pdf','Yuxiang_Zhai_CV_CN.pdf')+'" target="_blank" rel="noopener">'+tr('Download CV','下载简历')+' ↗</a></div></div><img class="portrait" src="portrait.webp" alt="'+tr('Yuxiang Zhai wearing a red turtleneck','Yuxiang Zhai 的个人照片')+'" width="1094" height="1596"></div>'+sec('news',d.news.map(([date,t])=>row(date,t)))+
+$('main').innerHTML='<div class="hero"><div><small>'+tr('DESIGN RESEARCHER','设计研究者')+'</small><h1>'+d.name+'</h1>'+d.role+'<p>'+d.bio+'</p><div class="links"><a href="mailto:'+d.email+'">'+tr('Email me','邮件联系')+' ↗</a><a href="#publications">'+tr('All publications','全部论文')+' ↓</a>'+cvLink+'</div></div><img class="portrait" src="portrait.webp" alt="'+tr('Yuxiang Zhai wearing a red turtleneck','Yuxiang Zhai 的个人照片')+'" width="1094" height="1596"></div>'+sec('news',d.news.map(([date,t])=>row(date,t)))+
 sec('research',d.research.map((r,i)=>row('0'+(i+1),'<h3>'+r.title+'</h3>'+r.description+'<h4>'+tr('Related publications','相关研究')+'</h4>'+r.papers.map(related).join(''))))+
 sec('practice',d.practice.map(item=>row(item.date,title(item.title,item.role)+'<div class="project">'+item.description+'</div><h4>'+tr('Project overview','项目概览')+'</h4>'+gallery(item))))+
 sec('publications',d.papers.map(({id,venue,title:t,authors,url})=>row(zh?venue.replace(/Published (\d+)/,'$1 年出版'):venue,title('<a target="_blank" rel="noopener" aria-label="'+tr('Open publication: ','查看论文：')+''+t+'" href="'+url+'">'+t+' ↗</a>',authors.replace('Y. Zhai','<strong>Y. Zhai</strong>')),'paper-'+id)))+
